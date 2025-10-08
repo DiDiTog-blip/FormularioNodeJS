@@ -1,0 +1,155 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: black;
+  color: white;
+}
+
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: black;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 15px white;
+}
+
+h1, h2, h3 {
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  border-bottom: 3px solid red;
+  padding-bottom: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #34495e;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #bdc3c7;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52,152,219,0.1);
+}
+
+.erro {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+  display: block;
+}
+
+.invalido {
+  border-color: #e74c3c !important;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+.enviar {
+  background-color: #3498db;
+  color: white;
+}
+
+.editar {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.remover {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.cancelar {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.lista-pessoas {
+  margin-top: 2rem;
+  background: #37393b;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.pessoa-item {
+  background: #708090;
+  padding: 20px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pessoa-item:hover {
+  transform: translateX(5px);
+  transition: transform 0.2s;
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    padding: 20px;
+  }
+  
+  .pessoa-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .pessoa-item button {
+    margin-top: 10px;
+  }
+}
+
+.dados-enviados ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dados-enviados li {
+  margin-bottom: 0.8rem;
+  padding: 8px;
+  background-color: black;
+  border-radius: 4px;
+}
+
+.dados-enviados li strong {
+  color: #3498db;
+  min-width: 80px;
+  display: inline-block;
+}
